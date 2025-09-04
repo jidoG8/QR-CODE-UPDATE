@@ -1,6 +1,6 @@
 /* 
-    @date: 2025/08/4
-    @code: FrontEnd Challenge one 
+    @date: 2025/01/03
+    @code: FrontEnd Challenge - QR Code Component
 */
 
 @import url("https://fonts.googleapis.com/css2?family=Outfit:wght@400;700&display=swap");
@@ -14,15 +14,16 @@
 	}
 
 	body {
-		margin: 0;
-		padding: 1rem;
-		background-color: var(--bg-primary);
+		background-color: hsl(0, 0%, 100%);
 		display: flex;
 		justify-content: center;
 		align-items: center;
 		min-height: 100vh;
+		margin: 0;
+		padding: 1rem;
 		font-family: "Outfit", sans-serif;
 		font-size: 15px;
+		margin: 1em;
 	}
 }
 
@@ -31,7 +32,7 @@
 		--text-secondary: hsl(216, 15%, 48%);
 		--text-primary: hsl(218, 44%, 22%);
 		--bg-primary: hsl(212, 45%, 89%);
-		--bg-card: #fff;
+		--bg-card: hsl(0, 0%, 100%);
 	}
 }
 
@@ -39,21 +40,43 @@
 	.container {
 		background-color: var(--bg-card);
 		padding: 1rem;
-		width: min(320px, 90vw);
+		width: min(370px, 90vw);
 		border-radius: 1.25rem;
 		text-align: center;
-		box-shadow: 0 25px 25px rgba(0, 0, 0, 0.05);
+		box-shadow: 0 25px 25px hsl(0, 0%, 0%, 0.05);
 	}
 
 	.container img {
 		width: 100%;
-		height: auto;
 		border-radius: 0.625rem;
+		display: block;
+	}
+
+	.container h2 {
+		color: var(--text-primary);
+		font-weight: 700;
+		margin: 1.5rem 0 1rem;
+	}
+
+	.container p {
+		color: var(--text-secondary);
+		font-weight: 400;
+		margin: 0 0 1rem;
+	}
+
+	.canvas {
+		background-color: var(--bg-primary);
+		display: flex;
+		width: 100%;
+		justify-content: center;
+		align-items: center;
+		padding: 4em;
+		box-shadow: 1px 2px 10px rgba(0, 0, 0, 0.3);
 	}
 }
 
-@media (min-width: 768px) {
+@media (min-width: 370px) {
 	.container {
-		width: min(320px, 50vw);
+		width: min(370px, 50vw);
 	}
 }
